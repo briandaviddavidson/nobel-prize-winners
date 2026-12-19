@@ -17,7 +17,7 @@ export const metadata = {
   openGraph: {
     title,
     description,
-    url: '/nobel/',
+    url: `${BASE_PATH}/`,
     siteName: 'Brian Davidson',
     type: 'website',
   },

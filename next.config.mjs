@@ -1,6 +1,6 @@
 import { BASE_PATH } from './lib/site.js';
 
-// Static export, deployed at https://briandaviddavidson.com/nobel/
+// Static export, deployed at https://briandaviddavidson.com/stories/nobel/ (base path from NEXT_PUBLIC_BASE_PATH)
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
