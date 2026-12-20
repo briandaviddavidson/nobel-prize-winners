@@ -32,18 +32,6 @@ export default function Home() {
 
   return (
     <LaureatePanelProvider>
-      <header className="site-bar">
-        <div className="wrap">
-          <a className="site-name" href="#top">
-            <Mark />
-            Who Wins the Nobel
-          </a>
-          <a className="byline" href="https://briandaviddavidson.com/">
-            Brian Davidson
-          </a>
-        </div>
-      </header>
-
       <main className="wrap" id="top">
         <section className="hero" aria-labelledby="page-title">
           <p className="eyebrow">A data story · 1901–{lastYear}</p>
